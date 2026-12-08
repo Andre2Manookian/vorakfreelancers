@@ -100,6 +100,7 @@ export default function Navbar() {
     { to: '/jobs', label: t('nav.browseJobs') },
     { to: '/services', label: t('nav.browseServices') },
     { to: '/courses', label: t('nav.courses') },
+    { to: '/about', label: t('nav.about') },
     { to: '/#how-it-works', label: t('nav.howItWorks'), hash: true },
   ]
 
@@ -307,7 +308,11 @@ export default function Navbar() {
           </Link>
           <Link to="/courses" className="navbar-mobile-link" onClick={() => setMenuOpen(false)}>
             <span className="navbar-mobile-link-icon">🎓</span>
-            Courses
+            {t('nav.courses')}
+          </Link>
+          <Link to="/about" className="navbar-mobile-link" onClick={() => setMenuOpen(false)}>
+            <span className="navbar-mobile-link-icon">ℹ️</span>
+            {t('nav.about')}
           </Link>
           <a href="/#how-it-works" className="navbar-mobile-link" onClick={() => setMenuOpen(false)}>
             <span className="navbar-mobile-link-icon">❓</span>

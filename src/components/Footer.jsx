@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { useLanguage } from '../contexts/LanguageContext'
+import wsaLogo from '../assets/WSA National Nominee 2026.svg'
 
 export default function Footer() {
   const { t } = useLanguage()
@@ -130,8 +131,32 @@ export default function Footer() {
           </p>
           <div style={{
             display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'flex-end',
             gap: '16px',
+            flexWrap: 'wrap',
           }}>
+            <a
+              href="https://wsa-global.org"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="World Summit Awards"
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                flexShrink: 0,
+              }}
+            >
+              <img
+                src={wsaLogo}
+                alt={t('about.wsaLogoAlt')}
+                style={{
+                  width: 'clamp(74px, 9vw, 104px)',
+                  height: 'auto',
+                  display: 'block',
+                }}
+              />
+            </a>
             {[
               ['https://instagram.com/vorakfreelancers',
                 '@vorakfreelancers'],

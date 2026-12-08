@@ -116,6 +116,22 @@
   transition: border-color 0.2s;
 }
 
+.filter-group select:hover,
+.filter-group input[type="number"]:hover,
+.filter-group input[type="text"]:hover {
+  border-color: rgba(15, 110, 86, 0.55);
+}
+
+.filter-group select,
+.filter-group input[type="number"] {
+  color-scheme: dark;
+}
+
+[data-theme="light"] .filter-group select,
+[data-theme="light"] .filter-group input[type="number"] {
+  color-scheme: light;
+}
+
 .filter-group select:focus,
 .filter-group input[type="number"]:focus {
   border-color: var(--color-teal);
@@ -151,6 +167,13 @@
 .checkbox-label:hover {
   border-color: var(--border-hover);
   background: rgba(15, 110, 86, 0.03);
+}
+
+.checkbox-label:has(input:checked),
+.toggle-label:has(input:checked) {
+  border-color: #0F6E56;
+  background: rgba(15, 110, 86, 0.12);
+  color: var(--text-primary);
 }
 
 .checkbox-label input[type="checkbox"],

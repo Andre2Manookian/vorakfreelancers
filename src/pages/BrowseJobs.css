@@ -114,7 +114,12 @@
   font-size: 14px;
   font-family: inherit;
   outline: none;
-  transition: border-color 0.2s;
+  transition: border-color 0.2s, background 0.2s, box-shadow 0.2s;
+}
+
+.filter-group select:hover,
+.filter-group input[type="number"]:hover {
+  border-color: rgba(15, 110, 86, 0.55);
 }
 
 .filter-group select:focus,

@@ -93,6 +93,24 @@
   background: rgba(15, 110, 86, 0.12);
   color: var(--text-primary);
   border-color: #0F6E56;
+  box-shadow: 0 0 0 2px rgba(15, 110, 86, 0.12);
+}
+
+.courses-pill:hover {
+  border-color: rgba(15, 110, 86, 0.7);
+  color: var(--text-primary);
+  background: rgba(15, 110, 86, 0.06);
+}
+
+.courses-pill:active {
+  transform: translateY(1px);
+}
+
+.courses-pill:focus-visible,
+.courses-filter-button:focus-visible,
+.filter-drawer-pills .courses-pill:focus-visible {
+  outline: 2px solid #0F6E56;
+  outline-offset: 2px;
 }
 
 .courses-filter-row {
